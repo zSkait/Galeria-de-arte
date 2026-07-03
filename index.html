@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte - Exposición Principal</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <header>
+        <nav class="menu-navegacion">
+            <a href="#" class="enlace-menu">Inicio</a>
+            <a href="#" class="enlace-menu">Galería</a>
+            <a href="#" class="enlace-menu">Quiénes Somos</a>
+            <a href="#" class="enlace-menu">Contacto</a>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+
+        <h1 class="titulo-galeria" style="text-align: center;">
+            Exposición Contemporánea
+        </h1>
+
+        <p class="subtitulo">
+            Explorando el realismo y la irreverencia.
+        </p>
+
+        <section id="obra-principal">
+
+            <div class="marco-cuadro">
+
+                <img src="principal.jpg"
+                    alt="Gabriel García Márquez"
+                    class="imagen-principal">
+
+            </div>
+
+            <div class="info-cuadro">
+
+                <h2>La irreverencia del genio</h2>
+
+                <p class="autor">
+                    Homenaje a Gabriel García Márquez
+                </p>
+
+                <p class="descripcion">
+                    Una pieza impactante que combina el retrato al óleo con
+                    texturas mixtas, capturando un gesto audaz y humano del
+                    Nobel colombiano.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="galeria-gabo">
+
+            <h2 class="titulo-galeria-secundaria">
+                Obras destacadas de Gabriel García Márquez
+            </h2>
+
+            <div class="contenedor-cards">
+
+                <div class="card-obra">
+
+                    <img src="img/cien-anos-soledad.jpg"
+                        alt="Cien años de soledad"
+                        class="imagen-card">
+
+                    <div class="info-card">
+
+                        <h3>"Cien años de soledad"</h3>
+
+                        <p class="autor">
+                            1967
+                        </p>
+
+                        <p class="descripcion">
+                            La novela más emblemática del realismo mágico.
+                            Narra la historia de la familia Buendía a lo largo
+                            de generaciones en el mítico Macondo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card-obra">
+
+                    <img src="img/el-amor-en-los-tiempos-del-colera.jpg"
+                        alt="El amor en los tiempos del cólera"
+                        class="imagen-card">
+
+                    <div class="info-card">
+
+                        <h3>"El amor en los tiempos del cólera"</h3>
+
+                        <p class="autor">
+                            1985
+                        </p>
+
+                        <p class="descripcion">
+                            Una historia de amor perseverante, ambientada en
+                            el Caribe colombiano, que explora la espera,
+                            el paso del tiempo y la pasión.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="card-obra">
+
+                    <img src="img/cronica-una-muerte-anunciada.jpg"
+                        alt="Crónica de una muerte anunciada"
+                        class="imagen-card">
+
+                    <div class="info-card">
+
+                        <h3>"Crónica de una muerte anunciada"</h3>
+
+                        <p class="autor">
+                            1981
+                        </p>
+
+                        <p class="descripcion">
+                            Crónica periodística y novela a la vez,
+                            retrata la reconstrucción de un crimen
+                            anunciado por todo un pueblo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="video-gabo">
+
+            <video controls width="700">
+
+                <source src="video/gabo.mp4" type="video/mp4">
+
+                Tu navegador no soporta video.
+
+            </video>
+
+        </section>
+
+        <section class="botones-acciones">
+
+            <a href="https://www.fundaciongabo.org/es" target="_blank">
+
+                <button>
+                    Enviar
+                </button>
+
+            </a>
+
+            <button>
+                Guardar
+            </button>
+
+            <button>
+                Otro botón
+            </button>
+
+        </section>
+
+<section class="carrusel">
+
+    <h2 class="titulo-galeria-secundaria">
+        Línea de Tiempo Visual
+    </h2>
+
+    <div class="carrusel-contenedor">
+
+        <input type="radio"
+            name="carrusel-control"
+            id="slide-1"
+            checked
+            hidden>
+        <input type="radio"
+            name="carrusel-control"
+            id="slide-2"
+            hidden>
+        <input type="radio"
+            name="carrusel-control"
+            id="slide-3"
+            hidden>
+        <div class="carrusel-slides">
+            <div class="carrusel-item">
+                <img src="img/cien-anos-soledad.jpg"
+                    alt="Cien años de soledad">
+            </div>
+            <div class="carrusel-item">
+
+                <img src="img/el-amor-en-los-tiempos-del-colera.jpg"
+                    alt="El amor en los tiempos del cólera">
+            </div>
+            <div class="carrusel-item">
+                <img src="img/cronica-una-muerte-anunciada.jpg"
+                    alt="Crónica de una muerte anunciada">
+            </div>
+        </div>
+        <div class="carrusel-flechas">
+            <div class="controles-slide-1">
+                <label for="slide-3" class="flecha">
+                    &#10094;
+                </label>
+                <label for="slide-2" class="flecha">
+                    &#10095;
+                </label>
+            </div>
+            <div class="controles-slide-2">
+                <label for="slide-1" class="flecha">
+                    &#10094;
+                </label>
+                <label for="slide-3" class="flecha">
+                    &#10095;
+                </label>
+            </div>
+            <div class="controles-slide-3">
+                <label for="slide-2" class="flecha">
+                    &#10094;
+                </label>
+                <label for="slide-1" class="flecha">
+                    &#10095;
+                </label>
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-contenido">
+
+            <p>Políticas de publicación</p>
+
+            <p>Redes sociales</p>
+
+            <p>Derechos de autor © 2026</p>
+
+            <p>Información de la web</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

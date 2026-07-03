@@ -1,0 +1,364 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f1ea;
+    color: #333333;
+}
+
+.menu-navegacion{
+    background-color: #1a1a1a;
+    padding: 15px;
+    text-align: center;
+}
+
+.enlace-menu{
+    color: white;
+    text-decoration: none;
+    margin: 0px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+
+}
+
+.enlace-menu:hover{
+    color: #cca43b;
+}
+
+.contenedor-principal{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.info-cuadro h2{
+    color: #222222;
+}
+
+.titulo-galeria{
+    font-size: 32px;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.subtitulo{
+    font-style: italic;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#obra-principal{
+    background-color: #3d3d3f;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 30px;
+    margin-top: 25px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.marco-cuadro{
+    background-color: black;
+    border: 5px solid black;
+    transition: .3s;
+}
+
+.marco-cuadro:hover{
+    border-color: #cca43b;
+    transform: scale(1.02);
+}
+
+.imagen-cuadro{
+    max-width: 100%;
+    max-height: 500px;
+    height: auto;
+    display: block;
+}
+
+.imagen-principal{
+    max-width:100%;
+    max-height:500px;
+}
+
+.descripcion{
+    color: #d0d0d0;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.autor{
+    color: #cca43b;
+    font-weight: bold;
+}
+
+.descripcion{
+    line-height: 1.6;
+}
+
+.segunda-obra{
+    text-align: center;
+    margin-bottom: 50px;
+
+}
+
+.galeria-gabo{
+    margin-top: 50px;
+}
+
+.titulo-galeria-secundaria{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contenedor-cards{
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card-obra{
+    width: 180px;
+    background: #fdf8e9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,.15);
+    transition: .3s;
+}
+
+.card-obra:hover{
+    transform: translateY(-5px);
+}
+
+.video-gabo{
+    margin-top: 50px;
+    text-align: center;
+}
+
+.video-gabo video{
+    width: 80%;
+    max-width: 800px;
+}
+
+.botones-acciones{
+    margin: 50px 0px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.botones-acciones button{
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 16px;
+    transition: .3s;
+
+}
+
+.botones-acciones button:hover{
+    background-color: #cca43b;
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-contenido{
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.carrusel{
+    margin: 50px auto;
+    text-align: center;
+}
+
+.carrusel img{
+    width: 500px;
+    max-width: 100%;
+}
+
+footer{
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+.footer-contenido p{
+    margin: 10px 0px;
+}
+
+.galeria-gabo{
+    margin-top: 60px;
+}
+
+.titulo-galeria-secundaria{
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.contenedor-cards{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+}
+
+.card-obra{
+    width: 280px;
+    background: #f9f4e6;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+    transition: .3s;
+}
+
+.card-obra:hover{
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.imagen-card{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.info-card{
+    padding: 12px;
+}
+
+.info-card h3{
+    margin: 0;
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 18px;
+    color: #2b2b2b;
+}
+
+.info-card .autor{
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.info-card .descripcion{
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+.carrusel{
+    margin-top: 60px;
+    text-align: center;
+}
+
+.carrusel-contenedor{
+    position: relative;
+    width: 600px;
+    max-width: 100%;
+    height: 450px;
+    margin: 30px auto;
+    overflow: hidden;
+    border: 5px solid #cca43b;
+    border-radius: 10px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,.25);
+}
+
+.carrusel-slides{
+    display: flex;
+    width: 300%;
+    height: 100%;
+    transition: transform .6s ease;
+}
+
+.carrusel-item{
+    width: 33.333%;
+    flex-shrink: 0;
+}
+
+.carrusel-item img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+#slide-1:checked ~ .carrusel-slides{
+    transform: translateX(0%);
+}
+
+#slide-2:checked ~ .carrusel-slides{
+    transform: translateX(-33.333%);
+}
+
+#slide-3:checked ~ .carrusel-slides{
+    transform: translateX(-66.666%);
+}
+
+.carrusel-flechas div{
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    transform: translateY(-50%);
+    justify-content: space-between;
+    padding: 0px 15px;
+    box-sizing: border-box;
+}
+
+#slide-1:checked ~ .carrusel-flechas .controles-slide-1,
+#slide-2:checked ~ .carrusel-flechas .controles-slide-2,
+#slide-3:checked ~ .carrusel-flechas .controles-slide-3{
+    display: flex;
+}
+
+.carrusel-flechas{
+    pointer-events: none;
+}
+
+.flecha{
+    pointer-events: auto;
+    width: 45px;
+    height: 45px;
+    background-color: rgba(0,0,0,.65);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.flecha:hover{
+    background-color: #cca43b;
+}
+/* recie me doy cuenta que asi se dejan comentarios, la vd es que ya me da pereza organizar el css a si que lo dejare asi.
